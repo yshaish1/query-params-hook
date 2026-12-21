@@ -1,2 +1,7 @@
 node_modules
 lib
+playground/dist
+.vitest-attachments
+tests/__screenshots__
+*.tgz
+.DS_Store
